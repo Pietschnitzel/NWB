@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//NWB//Disruptions//DE
 BEGIN:VEVENT
-UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506268/rs-1-ersatzfahrplan-vom-30-11-bis-07-12-2026.pdf
-SUMMARY:RS1 – Baustelle
-DTSTART:20261123T040000.000
-DTEND:20261130T013000.000
-DESCRIPTION:Aufgrund von Gleiserneuerungen\, Brücken- und Instandhaltungsarbeiten an der Infrastruktur/Strecke (IH-Strecken-\, IH-Knoten- und IH-Präventions-Container) der Deutschen Bahn (DB InfraGO AG) halten die Zugverbindungen von Montag\, 30. November\, bis Montagnacht\, 7. Dezember\, nicht in Bremen-Walle. Alternativ können Reisende zwischen Bremen Hbf und Bremen-Oslebshausen den Ersatzverkehr mit Bussen nutzen. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506268/rs-1-ersatzfahrplan-vom-30-11-bis-07-12-2026.pdf
-CATEGORIES:RS1
-END:VEVENT
-BEGIN:VEVENT
 UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506269/rs-1-ersatzfahrplan-vom-30-11-bis-02-12-2026.pdf
 SUMMARY:RS1 – Baustelle
 DTSTART:20261130T040000.000
@@ -34,11 +26,11 @@ DESCRIPTION:Aufgrund von Gleiserneuerungen und Oberleitungsarbeiten Deutschen Ba
 CATEGORIES:RS1
 END:VEVENT
 BEGIN:VEVENT
-UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506263/rs-2-ersatzfahrplan-vom-23-11-bis-29-11-2026.pdf
+UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506270/rs-2-ersatzfahrplan-vom-30-11-bis-07-12-2026.pdf
 SUMMARY:RS1 – Baustelle
 DTSTART:20261207T040000.000
 DTEND:20261213T040000.000
-DESCRIPTION:Aufgrund von verschiedenen Baumaßnahmen (Gleis-\, Brücken-\, Weichen-\, Bahnsteigarbeiten und Instandhaltungsarbeiten an der Infrastruktur/Strecke (IH-Strecken-Container und IH-Präventions-Container)) der Deutschen Bahn (DB InfraGO AG) werden einige Zugverbindungen der Linie RS 2 von Montag\, 23. November\, bis Sonntag\, 29. November\, auf unterschiedlichen Streckenabschnitten durch einen Ersatzverkehr mit Bussen bedient bzw. fahren zu veränderten Fahrzeiten. Außerdem hält am Donnerstag\, 26. November\, die Zugverbindung mit der regulären Abfahrtszeit um 21:33 Uhr ab Bremen Hbf in Richtung Twistringen nicht in Dreye\, Barrien\, Bramstedt (b Syke) und Bassum. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506263/rs-2-ersatzfahrplan-vom-23-11-bis-29-11-2026.pdf
+DESCRIPTION:Aufgrund von Gleiserneuerungen\, Brücken- und Instandhaltungsarbeiten an der Infrastruktur/Strecke (IH-Strecken-Container und IH-Präventions-Container) der Deutschen Bahn (DB InfraGO AG) werden einige Zugverbindungen der Linie RS 2 von Montag\, 30. November\, bis Sonntag\, 6. Dezember\, auf unterschiedlichen Streckenabschnitten durch einen Ersatzverkehr mit Bussen bedient bzw. fahren zu veränderten Fahrzeiten. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506270/rs-2-ersatzfahrplan-vom-30-11-bis-07-12-2026.pdf
 CATEGORIES:RS1
 END:VEVENT
 END:VCALENDAR

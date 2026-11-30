@@ -10,6 +10,14 @@ DESCRIPTION:Aufgrund von Straßenbauarbeiten kann die reguläre Ersatzhaltestell
 CATEGORIES:RB84
 END:VEVENT
 BEGIN:VEVENT
+UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506268/rs-1-ersatzfahrplan-vom-30-11-bis-07-12-2026.pdf
+SUMMARY:RB84 – Baustelle
+DTSTART:20261130T040000.000
+DTEND:20261207T013000.000
+DESCRIPTION:Aufgrund von Gleiserneuerungen\, Brücken- und Instandhaltungsarbeiten an der Infrastruktur/Strecke (IH-Strecken-\, IH-Knoten- und IH-Präventions-Container) der Deutschen Bahn (DB InfraGO AG) halten die Zugverbindungen von Montag\, 30. November\, bis Montagnacht\, 7. Dezember\, nicht in Bremen-Walle. Alternativ können Reisende zwischen Bremen Hbf und Bremen-Oslebshausen den Ersatzverkehr mit Bussen nutzen. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506268/rs-1-ersatzfahrplan-vom-30-11-bis-07-12-2026.pdf
+CATEGORIES:RB84
+END:VEVENT
+BEGIN:VEVENT
 UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506262/rb-85-ersatzfahrplan-am-02-12-2026.pdf
 SUMMARY:RB84 – Baustelle
 DTSTART:20261210T210000.000
