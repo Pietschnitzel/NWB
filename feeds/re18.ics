@@ -9,4 +9,12 @@ DTEND:20261211T073000.000
 DESCRIPTION:Aufgrund von Instandhaltungsarbeiten an der Infrastruktur/Strecke (IH-Strecken-Container) der Deutschen Bahn (DB InfraGO AG) werden sechs Zugverbindungen in den späten Abend-\, Nacht- und frühen Morgenstunden von Donnerstag\, 10. Dezember\, bis Freitag\, 11. Dezember\, zwischen Osnabrück Hbf und Bramsche durch einen Ersatzverkehr mit Bussen bedient. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506288/re-18-ersatzfahrplan-vom-16-12-bis-20-12-2026.pdf
 CATEGORIES:RE18
 END:VEVENT
+BEGIN:VEVENT
+UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506251/rb-58-ersatzfahrplan-vom-10-12-bis-11-12-2026.pdf
+SUMMARY:RE18 – Baustelle
+DTSTART:20261216T210000.000
+DTEND:20261220T011500.000
+DESCRIPTION:Aufgrund von Instandhaltungsarbeiten an der Infrastruktur/Strecke (IH-Strecken-Container) der Deutschen Bahn (DB InfraGO AG) werden fünf Zugverbindungen in den späten Abend-\, Nacht- und frühen Morgenstunden von Mittwoch\, 16. Dezember\, bis Samstag\, 19. Dezember\, zwischen Wilhelmshaven und Cloppenburg bzw. auf kürzeren Streckenabschnitten durch einen Ersatzverkehr mit Bussen bedient. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506251/rb-58-ersatzfahrplan-vom-10-12-bis-11-12-2026.pdf
+CATEGORIES:RE18
+END:VEVENT
 END:VCALENDAR
