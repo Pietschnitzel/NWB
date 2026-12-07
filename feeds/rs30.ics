@@ -10,11 +10,11 @@ DESCRIPTION:Aufgrund verschiedener Bauarbeiten (Brücken-\, Weichen-\, Gleis-\, 
 CATEGORIES:RS30
 END:VEVENT
 BEGIN:VEVENT
-UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506273/rs-4-ersatzfahrplan-ab-30-11-bis-07-12-2026.pdf
+UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506278/rs-4-ersatzfahrplan-vom-07-12-bis-12-12-2026.pdf
 SUMMARY:RS30 – Baustelle
 DTSTART:20261207T051500.000
 DTEND:20261210T223000.000
-DESCRIPTION:Aufgrund von Instandhaltungsarbeiten an der Infrastruktur/Strecke (IH-Strecken-Container/IH-Knoten-Container) und Arbeiten an der Leit- und Sicherungstechnik der Deutschen Bahn (DB InfraGO AG) werden einige Zugverbindungen der Linie RS 4 in den späten Abend- und Nachtstunden von Montagabend\, 30. November\, bis Montagnacht\, 7. Dezember\, zwischen Hude und Bremen Hbf durch einen Ersatzverkehr mit Bussen bedient bzw. ist ein Umstieg in die Züge der Linie RS 3 erforderlich. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506273/rs-4-ersatzfahrplan-ab-30-11-bis-07-12-2026.pdf
+DESCRIPTION:Aufgrund von Instandhaltungsarbeiten an der Infrastruktur/Strecke (IH-Strecken-Container)\, Schienenschleifen an Weichen und Arbeiten an der Leit- und Sicherungstechnik der Deutschen Bahn (DB InfraGO AG) werden einige Zugverbindungen der Linie RS 4 in den späten Abend- und Nachtstunden von Montagabend\, 7. Dezember\, bis Samstagnacht\, 12. Dezember\, zwischen Hude und Bremen Hbf durch einen Ersatzverkehr mit Bussen bedient bzw. ist ein Umstieg in die Züge der Linie RS 3 erforderlich. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506278/rs-4-ersatzfahrplan-vom-07-12-bis-12-12-2026.pdf
 CATEGORIES:RS30
 END:VEVENT
 END:VCALENDAR

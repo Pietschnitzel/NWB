@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//NWB//Disruptions//DE
 BEGIN:VEVENT
-UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506278/rs-4-ersatzfahrplan-vom-07-12-bis-12-12-2026.pdf
-SUMMARY:RS4 – Baustelle
-DTSTART:20261130T211500.000
-DTEND:20261207T014500.000
-DESCRIPTION:Aufgrund von Instandhaltungsarbeiten an der Infrastruktur/Strecke (IH-Strecken-Container)\, Schienenschleifen an Weichen und Arbeiten an der Leit- und Sicherungstechnik der Deutschen Bahn (DB InfraGO AG) werden einige Zugverbindungen der Linie RS 4 in den späten Abend- und Nachtstunden von Montagabend\, 7. Dezember\, bis Samstagnacht\, 12. Dezember\, zwischen Hude und Bremen Hbf durch einen Ersatzverkehr mit Bussen bedient bzw. ist ein Umstieg in die Züge der Linie RS 3 erforderlich. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506278/rs-4-ersatzfahrplan-vom-07-12-bis-12-12-2026.pdf
-CATEGORIES:RS4
-END:VEVENT
-BEGIN:VEVENT
 UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506301/rs-4-ersatzfahrplan-vom-15-12-bis-zum-20-12-2026.pdf
 SUMMARY:RS4 – Baustelle
 DTSTART:20261207T211500.000

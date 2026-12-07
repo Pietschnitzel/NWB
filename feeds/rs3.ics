@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//NWB//Disruptions//DE
 BEGIN:VEVENT
-UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506277/rs-3-ersatzfahrplan-vom-07-12-bis-13-12-2026.pdf
-SUMMARY:RS3 – Baustelle
-DTSTART:20261207T041500.000
-DTEND:20261213T003000.000
-DESCRIPTION:Aufgrund verschiedener Bauarbeiten (Brücken-\, Weichen-\, Gleis-\, Schienenarbeiten\, Arbeiten an der Leit- und Sicherungstechnik und Instandhaltungsarbeiten an der Infrastruktur/Strecke (IH-Knoten-Container und IH-Strecken-Container)) der Deutschen Bahn (DB InfraGO AG) werden einige Züge der Linie RS 3 von Montagmorgen\, 7. Dezember\, bis Samstagabend\, 12. Dezember\, in den frühen Morgen-\, späten Abend- und Nachtstunden auf unterschiedlichen Streckenabschnitten durch einen Ersatzverkehr mit Bussen bedient. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506277/rs-3-ersatzfahrplan-vom-07-12-bis-13-12-2026.pdf
-CATEGORIES:RS3
-END:VEVENT
-BEGIN:VEVENT
 UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506300/rs-3-ersatzfahrplan-vom-14-12-bis-zum-20-12-2026.pdf
 SUMMARY:RS3 – Baustelle
 DTSTART:20261207T041500.000

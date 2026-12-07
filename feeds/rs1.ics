@@ -2,22 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//NWB//Disruptions//DE
 BEGIN:VEVENT
-UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506274/rs-1-bremen-farge-bremen-hbf-ersatzfahrplan-vom-07-12-bis-13-12-2026.pdf
-SUMMARY:RS1 – Baustelle
-DTSTART:20261130T040000.000
-DTEND:20261207T013000.000
-DESCRIPTION:Aufgrund von Gleiserneuerungen und Oberleitungsarbeiten Deutschen Bahn (DB InfraGO AG) halten die Zugverbindungen von Montag\, 7. Dezember\, bis Samstagabend\, 12. Dezember\, nicht in Bremen-Walle. Alternativ können Reisende zwischen Bremen Hbf und Bremen-Oslebshausen den Ersatzverkehr mit Bussen nutzen. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506274/rs-1-bremen-farge-bremen-hbf-ersatzfahrplan-vom-07-12-bis-13-12-2026.pdf
-CATEGORIES:RS1
-END:VEVENT
-BEGIN:VEVENT
-UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506275/rs-1-verden-aller-bremen-hbf-geanderte-zugnummern-am-12-12-2026.pdf
-SUMMARY:RS1 – Baustelle
-DTSTART:20261207T040000.000
-DTEND:20261213T040000.000
-DESCRIPTION:Aufgrund von Gleiserneuerungen und Oberleitungsarbeiten Deutschen Bahn (DB InfraGO AG) halten die Zugverbindungen von Montag\, 7. Dezember\, bis Samstagabend\, 12. Dezember\, nicht in Bremen-Walle. Alternativ können Reisende zwischen Bremen Hbf und Bremen-Oslebshausen den Ersatzverkehr mit Bussen nutzen. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506275/rs-1-verden-aller-bremen-hbf-geanderte-zugnummern-am-12-12-2026.pdf
-CATEGORIES:RS1
-END:VEVENT
-BEGIN:VEVENT
 UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506299/rs-1-ersatzfahrplan-vom-14-12-bis-zum-20-12-2026.pdf
 SUMMARY:RS1 – Baustelle
 DTSTART:20261207T040000.000
@@ -26,11 +10,19 @@ DESCRIPTION:Aufgrund von Bauarbeiten der Deutschen Bahn (DB InfraGO AG) können 
 CATEGORIES:RS1
 END:VEVENT
 BEGIN:VEVENT
-UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506270/rs-2-ersatzfahrplan-vom-30-11-bis-07-12-2026.pdf
+UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506302/rs-1-ersatzfahrplan-vom-21-12-bis-zum-22-12-2026.pdf
 SUMMARY:RS1 – Baustelle
 DTSTART:20261214T043000.000
 DTEND:20261220T021500.000
-DESCRIPTION:Aufgrund von Bauarbeiten der Deutschen Bahn (DB InfraGO AG) können die Züge von Montag\, 14. Dezember\, bis Sonntag\, 20. Dezember\, nicht nach dem regulären Fahrplan verkehren. Einige Zugverbindungen der Linie RS 1 werden zwischen Bremen-Burg und Bremen Hbf durch einen Ersatzverkehr mit Bussen bedient bzw. zwischen Achim/Langwedel und Verden (Aller). Zudem fahren einige Züge zu veränderten Fahrzeiten. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506270/rs-2-ersatzfahrplan-vom-30-11-bis-07-12-2026.pdf
+DESCRIPTION:Aufgrund von Bauarbeiten der Deutschen Bahn (DB InfraGO AG) können die Züge von Montag\, 14. Dezember\, bis Sonntag\, 20. Dezember\, nicht nach dem regulären Fahrplan verkehren. Einige Zugverbindungen der Linie RS 1 werden zwischen Bremen-Burg und Bremen Hbf durch einen Ersatzverkehr mit Bussen bedient bzw. zwischen Achim/Langwedel und Verden (Aller). Zudem fahren einige Züge zu veränderten Fahrzeiten. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506302/rs-1-ersatzfahrplan-vom-21-12-bis-zum-22-12-2026.pdf
+CATEGORIES:RS1
+END:VEVENT
+BEGIN:VEVENT
+UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506279/rs-2-ersatzfahrplan-vom-07-12-bis-13-12-2026.pdf
+SUMMARY:RS1 – Baustelle
+DTSTART:20261221T060000.000
+DTEND:20261222T233000.000
+DESCRIPTION:Aufgrund von Bauarbeiten der Deutschen Bahn (DB InfraGO AG) werden einige Zugverbindungen der Linie RS 1 von Montag\, 21. Dezember\, bis Dienstag\, 22. Dezember\, zwischen Langwedel und Verden (Aller) durch einen Ersatzverkehr mit Bussen bedient bzw. fahren zu veränderten Fahrzeiten. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506279/rs-2-ersatzfahrplan-vom-07-12-bis-13-12-2026.pdf
 CATEGORIES:RS1
 END:VEVENT
 END:VCALENDAR
