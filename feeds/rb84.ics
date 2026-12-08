@@ -9,20 +9,4 @@ DTEND:20261231T234500.000
 DESCRIPTION:Aufgrund von Straßenbauarbeiten kann die reguläre Ersatzhaltestelle in Brakel\, Bussteig 1\, ab Montag\, 26. Oktober\, bis voraussichtlich Ende Dezember nicht angefahren werden. An der Straße \\"Am Bahndamm\\" wird beidseitig alternativ in Richtung Paderborn Hbf an der Linienbushaltestelle Brakel\, Schulzentrum bzw. in der Gegenrichtung an einer neu eingerichteten Ersatzhaltestelle auf der gegenüberliegenden Straßenseite in Höhe der Hausnummer 34 gehalten. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/media_document/688/original.pdf
 CATEGORIES:RB84
 END:VEVENT
-BEGIN:VEVENT
-UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506274/rs-1-bremen-farge-bremen-hbf-ersatzfahrplan-vom-07-12-bis-13-12-2026.pdf
-SUMMARY:RB84 – Baustelle
-DTSTART:20261026T000000.000
-DTEND:20261231T234500.000
-DESCRIPTION:Aufgrund von Gleiserneuerungen und Oberleitungsarbeiten Deutschen Bahn (DB InfraGO AG) halten die Zugverbindungen von Montag\, 7. Dezember\, bis Samstagabend\, 12. Dezember\, nicht in Bremen-Walle. Alternativ können Reisende zwischen Bremen Hbf und Bremen-Oslebshausen den Ersatzverkehr mit Bussen nutzen. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506274/rs-1-bremen-farge-bremen-hbf-ersatzfahrplan-vom-07-12-bis-13-12-2026.pdf
-CATEGORIES:RB84
-END:VEVENT
-BEGIN:VEVENT
-UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506275/rs-1-verden-aller-bremen-hbf-geanderte-zugnummern-am-12-12-2026.pdf
-SUMMARY:RB84 – Baustelle
-DTSTART:20261207T040000.000
-DTEND:20261213T040000.000
-DESCRIPTION:Aufgrund von Gleiserneuerungen und Oberleitungsarbeiten Deutschen Bahn (DB InfraGO AG) halten die Zugverbindungen von Montag\, 7. Dezember\, bis Samstagabend\, 12. Dezember\, nicht in Bremen-Walle. Alternativ können Reisende zwischen Bremen Hbf und Bremen-Oslebshausen den Ersatzverkehr mit Bussen nutzen. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506275/rs-1-verden-aller-bremen-hbf-geanderte-zugnummern-am-12-12-2026.pdf
-CATEGORIES:RB84
-END:VEVENT
 END:VCALENDAR
