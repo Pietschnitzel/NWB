@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//NWB//Disruptions//DE
 BEGIN:VEVENT
-UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506274/rs-1-bremen-farge-bremen-hbf-ersatzfahrplan-vom-07-12-bis-13-12-2026.pdf
-SUMMARY:RS3 – Baustelle
-DTSTART:20261207T040000.000
-DTEND:20261213T040000.000
-DESCRIPTION:Aufgrund von Gleiserneuerungen und Oberleitungsarbeiten Deutschen Bahn (DB InfraGO AG) halten die Zugverbindungen von Montag\, 7. Dezember\, bis Samstagabend\, 12. Dezember\, nicht in Bremen-Walle. Alternativ können Reisende zwischen Bremen Hbf und Bremen-Oslebshausen den Ersatzverkehr mit Bussen nutzen. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506274/rs-1-bremen-farge-bremen-hbf-ersatzfahrplan-vom-07-12-bis-13-12-2026.pdf
-CATEGORIES:RS3
-END:VEVENT
-BEGIN:VEVENT
 UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506300/rs-3-ersatzfahrplan-vom-14-12-bis-zum-20-12-2026.pdf
 SUMMARY:RS3 – Baustelle
 DTSTART:20261207T041500.000
