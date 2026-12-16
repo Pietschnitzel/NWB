@@ -9,4 +9,20 @@ DTEND:20270104T004500.000
 DESCRIPTION:Aufgrund von Brückenerneuerungen der Deutschen Bahn (DB InfraGO AG) werden die Zugverbindungen von Freitagabend\, 1. Januar\, bis Freitag\, 14. Mai\, zwischen Osnabrück Hbf und Wellendorf durch einen Ersatzverkehr mit Bussen bedient. In diesem Ersatzfahrplan ist der Zeitraum von Freitagabend\, 1. Januar\, bis Sonntag\, 3. Januar\, abgebildet. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506304/rb-75-ersatzfahrplan-vom-04-01-bis-11-01-2027.pdf
 CATEGORIES:RB75
 END:VEVENT
+BEGIN:VEVENT
+UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506307/rb-75-ersatzfahrplan-vom-11-01-bis-17-01-2027.pdf
+SUMMARY:RB75 – Baustelle
+DTSTART:20270104T040000.000
+DTEND:20270111T004500.000
+DESCRIPTION:Aufgrund von Brückenerneuerungen der Deutschen Bahn (DB InfraGO AG) werden die Zugverbindungen der Linie RB 75 von Freitagabend\, 1. Januar\, bis Freitag\, 14. Mai\, zwischen Osnabrück Hbf und Wellendorf durch einen Ersatzverkehr mit Bussen bedient. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506307/rb-75-ersatzfahrplan-vom-11-01-bis-17-01-2027.pdf
+CATEGORIES:RB75
+END:VEVENT
+BEGIN:VEVENT
+UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506308/rb-84-ersatzfahrplan-vom-12-01-bis-16-01-2027.pdf
+SUMMARY:RB75 – Baustelle
+DTSTART:20270111T040000.000
+DTEND:20270118T004500.000
+DESCRIPTION:Aufgrund von Brückenerneuerungen der Deutschen Bahn (DB InfraGO AG) werden die Zugverbindungen der Linie RB 75 von Freitagabend\, 1. Januar\, bis Freitag\, 14. Mai\, zwischen Osnabrück Hbf und Wellendorf durch einen Ersatzverkehr mit Bussen bedient. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506308/rb-84-ersatzfahrplan-vom-12-01-bis-16-01-2027.pdf
+CATEGORIES:RB75
+END:VEVENT
 END:VCALENDAR
