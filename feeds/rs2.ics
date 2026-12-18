@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//NWB//Disruptions//DE
 BEGIN:VEVENT
-UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506300/rs-3-ersatzfahrplan-vom-14-12-bis-zum-20-12-2026.pdf
+UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506299/rs-1-ersatzfahrplan-vom-14-12-bis-zum-20-12-2026.pdf
 SUMMARY:RS2 – Baustelle
-DTSTART:20261213T064500.000
-DTEND:20261217T011500.000
-DESCRIPTION:Aufgrund von Bauarbeiten der Deutschen Bahn (DB InfraGO AG) können von Montag\, 14. Dezember\, bis Sonntag\, 20. Dezember\, einige Züge der Linie RS 3 nicht nach dem regulären Fahrplan verkehren. In den frühen Morgen-\, späten Abend- und Nachtstunden werden Zugverbindungen von Hude bis Oldenburg Hbf bzw. zwischen Bremen Hbf und Bremen Neustadt | Delmenhorst durch einen Ersatzverkehr mit Bussen bedient. Zudem fahren einige Züge zu veränderten Fahrzeiten. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506300/rs-3-ersatzfahrplan-vom-14-12-bis-zum-20-12-2026.pdf
+DTSTART:20261218T095800.000
+DTEND:20261218T200000.000
+DESCRIPTION:Aufgrund eines Oberleitungsschadens in Syke ist die Strecke zwischen Bremen Hbf und Twistringen aktuell gesperrt. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506299/rs-1-ersatzfahrplan-vom-14-12-bis-zum-20-12-2026.pdf
 CATEGORIES:RS2
 END:VEVENT
 END:VCALENDAR
