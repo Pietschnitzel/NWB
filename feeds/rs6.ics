@@ -4,9 +4,9 @@ PRODID:-//NWB//Disruptions//DE
 BEGIN:VEVENT
 UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506288/re-18-ersatzfahrplan-vom-16-12-bis-20-12-2026.pdf
 SUMMARY:RS6 – Baustelle
-DTSTART:20261208T053000.000
-DTEND:20261212T150000.000
-DESCRIPTION:Aufgrund von Brückenarbeiten der Deutschen Bahn (DB InfraGO AG) werden die Zugverbindungen der Linie RS 6 von Dienstag\, 8. Dezember\, bis Freitag\, 11. Dezember\, zwischen Verden (Aller) und Rotenburg (Wümme) durch einen Ersatzverkehr mit Bussen bedient. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506288/re-18-ersatzfahrplan-vom-16-12-bis-20-12-2026.pdf
+DTSTART:20270105T053000.000
+DTEND:20270108T223000.000
+DESCRIPTION:Aufgrund von Bauarbeiten der Deutschen Bahn (DB InfraGO AG) werden die Zugverbindungen der Linie RS 6 von Dienstag\, 4. Januar\, bis Freitag\, 8. Januar\, zwischen Rotenburg (Wümme) und Verden (Aller) durch einen Ersatzverkehr mit Bussen bedient. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506288/re-18-ersatzfahrplan-vom-16-12-bis-20-12-2026.pdf
 CATEGORIES:RS6
 END:VEVENT
 END:VCALENDAR
