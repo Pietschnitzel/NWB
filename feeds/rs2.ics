@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//NWB//Disruptions//DE
 BEGIN:VEVENT
-UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506300/rs-3-ersatzfahrplan-vom-14-12-bis-zum-20-12-2026.pdf
+UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506309/rs-3-rs-30-ersatzfahrplan-vom-04-01-bis-07-01-2027.pdf
 SUMMARY:RS2 – Baustelle
 DTSTART:20270107T203000.000
 DTEND:20270110T031500.000
-DESCRIPTION:Aufgrund von Bauarbeiten der Deutschen Bahn (DB InfraGO AG) können von Montag\, 14. Dezember\, bis Sonntag\, 20. Dezember\, einige Züge der Linie RS 3 nicht nach dem regulären Fahrplan verkehren. In den frühen Morgen-\, späten Abend- und Nachtstunden werden Zugverbindungen von Hude bis Oldenburg Hbf bzw. zwischen Bremen Hbf und Bremen Neustadt | Delmenhorst durch einen Ersatzverkehr mit Bussen bedient. Zudem fahren einige Züge zu veränderten Fahrzeiten. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506300/rs-3-ersatzfahrplan-vom-14-12-bis-zum-20-12-2026.pdf
+DESCRIPTION:Aufgrund von Instandhaltungsarbeiten der Deutschen Bahn (DB InfraGO AG) werden einige Zugverbindungen der Linie RS 3 und eine der Linie RS 30 von Montag\, 4. Januar\, bis Donnerstag\, 7. Januar\, in den späten Abend-\, Nacht-\, und frühen Morgenstunden auf unterschiedlichen Streckenabschnitten durch einen Ersatzverkehr mit Bussen bedient bzw. fahren zu veränderten Fahrzeiten. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506309/rs-3-rs-30-ersatzfahrplan-vom-04-01-bis-07-01-2027.pdf
 CATEGORIES:RS2
 END:VEVENT
 END:VCALENDAR

@@ -2,14 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//NWB//Disruptions//DE
 BEGIN:VEVENT
-UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506302/rs-1-ersatzfahrplan-vom-21-12-bis-zum-22-12-2026.pdf
-SUMMARY:RS1 – Baustelle
-DTSTART:20261214T043000.000
-DTEND:20261220T021500.000
-DESCRIPTION:Aufgrund von Bauarbeiten der Deutschen Bahn (DB InfraGO AG) können die Züge von Montag\, 14. Dezember\, bis Sonntag\, 20. Dezember\, nicht nach dem regulären Fahrplan verkehren. Einige Zugverbindungen der Linie RS 1 werden zwischen Bremen-Burg und Bremen Hbf durch einen Ersatzverkehr mit Bussen bedient bzw. zwischen Achim/Langwedel und Verden (Aller). Zudem fahren einige Züge zu veränderten Fahrzeiten. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506302/rs-1-ersatzfahrplan-vom-21-12-bis-zum-22-12-2026.pdf
-CATEGORIES:RS1
-END:VEVENT
-BEGIN:VEVENT
 UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506310/rs-1-ersatzfahrplan-vom-04-01-bis-08-01-2027.pdf
 SUMMARY:RS1 – Baustelle
 DTSTART:20261221T060000.000
