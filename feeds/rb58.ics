@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//NWB//Disruptions//DE
 BEGIN:VEVENT
-UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506289/rb-74-ersatzfahrplan-vom-17-12-bis-19-12-2026.pdf
+UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506315/rb-58-vom-14-01-bis-17-01-12027.pdf
 SUMMARY:RB58 – Baustelle
 DTSTART:20270105T201500.000
-DTEND:20270107T004500.000
-DESCRIPTION:Aufgrund von Instandhaltungsarbeiten der Deutschen Bahn (DB InfraGO AG) werden je Richtung zwei Zugverbindungen der Linie RB 58 in den späten Abend- und Nachtstunden am Dienstag\, 5. Januar\, zwischen Bremen Hbf und Wildeshausen durch einen Ersatzverkehr mit Bussen bedient und am Mittwoch\, 6. Januar\, zwischen Bremen Hbf und Delmenhorst. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506289/rb-74-ersatzfahrplan-vom-17-12-bis-19-12-2026.pdf
+DTEND:20270114T201500.000
+DESCRIPTION:Aufgrund von Instandhaltungsarbeiten der Deutschen Bahn (DB InfraGO AG) werden je Richtung zwei Zugverbindungen der Linie RB 58 in den späten Abend- und Nachtstunden am Dienstag\, 5. Januar\, zwischen Bremen Hbf und Wildeshausen durch einen Ersatzverkehr mit Bussen bedient und am Mittwoch\, 6. Januar\, zwischen Bremen Hbf und Delmenhorst. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506315/rb-58-vom-14-01-bis-17-01-12027.pdf
 CATEGORIES:RB58
 END:VEVENT
 END:VCALENDAR
