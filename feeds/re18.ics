@@ -9,4 +9,12 @@ DTEND:20270110T230000.000
 DESCRIPTION:Aufgrund von Instandhaltungsarbeiten an der Infrastruktur/Strecke der Deutschen Bahn (DB InfraGO AG) werden einige Zugverbindungen in den späten Abend-\, Nacht- und frühen Morgenstunden von Montag\, 11. Januar\, bis Sonntag\, 17. Januar\, zwischen Wilhelmshaven und Oldenburg (Oldb) Hbf sowie zwischen Bramsche und Osnabrück Hbf durch einen Ersatzverkehr mit Bussen bedient. Zudem kommt es zu einzelnen Fahrtzeitänderungen zwischen Wilhelmshaven und Osnabrück Hbf. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506314/re-18-ersatzfahrplan-vom-11-01-bis-17-01-2027.pdf
 CATEGORIES:RE18
 END:VEVENT
+BEGIN:VEVENT
+UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506317/re-18-ersatzfahrplan-vom-18-01-bis-25-01-2027.pdf
+SUMMARY:RE18 – Baustelle
+DTSTART:20270117T220000.000
+DTEND:20270118T203000.000
+DESCRIPTION:Aufgrund von Instandhaltungsarbeiten an der Infrastruktur/Strecke der Deutschen Bahn (DB InfraGO AG) werden einige Zugverbindungen in den späten Abend-\, Nacht- und frühen Morgenstunden von Montag\, 11. Januar\, bis Sonntag\, 17. Januar\, zwischen Wilhelmshaven und Oldenburg (Oldb) Hbf sowie zwischen Bramsche und Osnabrück Hbf durch einen Ersatzverkehr mit Bussen bedient. Zudem kommt es zu einzelnen Fahrtzeitänderungen zwischen Wilhelmshaven und Osnabrück Hbf. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506317/re-18-ersatzfahrplan-vom-18-01-bis-25-01-2027.pdf
+CATEGORIES:RE18
+END:VEVENT
 END:VCALENDAR

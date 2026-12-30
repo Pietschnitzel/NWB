@@ -2,10 +2,18 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//NWB//Disruptions//DE
 BEGIN:VEVENT
-UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506309/rs-3-rs-30-ersatzfahrplan-vom-04-01-bis-07-01-2027.pdf
+UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506316/rs-2-ersatzfahrplan-vom-11-01-bis-18-01-2027.pdf
 SUMMARY:RS2 – Baustelle
 DTSTART:20270107T203000.000
 DTEND:20270110T031500.000
+DESCRIPTION:Aufgrund von Instandhaltungsarbeiten der Deutschen Bahn (DB InfraGO AG) werden einige Zugverbindungen der Linie RS 2 von Donnerstag\, 7. Januar\, bis Sonntag\, 10. Januar\, in den späten Abend-\, Nacht- und frühen Morgenstunden zwischen Bremerhaven-Lehe und Bremen Hbf bzw. auf kürzeren Streckenabschnitten durch einen Ersatzverkehr mit Bussen bedient. Zudem fahren einige Züge zu veränderten Fahrzeiten. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506316/rs-2-ersatzfahrplan-vom-11-01-bis-18-01-2027.pdf
+CATEGORIES:RS2
+END:VEVENT
+BEGIN:VEVENT
+UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506309/rs-3-rs-30-ersatzfahrplan-vom-04-01-bis-07-01-2027.pdf
+SUMMARY:RS2 – Baustelle
+DTSTART:20270111T203000.000
+DTEND:20270118T030000.000
 DESCRIPTION:Aufgrund von Instandhaltungsarbeiten der Deutschen Bahn (DB InfraGO AG) werden einige Zugverbindungen der Linie RS 3 und eine der Linie RS 30 von Montag\, 4. Januar\, bis Donnerstag\, 7. Januar\, in den späten Abend-\, Nacht-\, und frühen Morgenstunden auf unterschiedlichen Streckenabschnitten durch einen Ersatzverkehr mit Bussen bedient bzw. fahren zu veränderten Fahrzeiten. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506309/rs-3-rs-30-ersatzfahrplan-vom-04-01-bis-07-01-2027.pdf
 CATEGORIES:RS2
 END:VEVENT
