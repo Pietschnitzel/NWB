@@ -9,4 +9,20 @@ DTEND:20270114T201500.000
 DESCRIPTION:Aufgrund von Instandhaltungsarbeiten der Deutschen Bahn (DB InfraGO AG) werden je Richtung zwei Zugverbindungen der Linie RB 58 in den späten Abend- und Nachtstunden am Dienstag\, 5. Januar\, zwischen Bremen Hbf und Wildeshausen durch einen Ersatzverkehr mit Bussen bedient und am Mittwoch\, 6. Januar\, zwischen Bremen Hbf und Delmenhorst. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506315/rb-58-vom-14-01-bis-17-01-12027.pdf
 CATEGORIES:RB58
 END:VEVENT
+BEGIN:VEVENT
+UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506318/rb-58-ersatzfahrplan-vom-19-01-bis-23-01-2027.pdf
+SUMMARY:RB58 – Baustelle
+DTSTART:20270114T201500.000
+DTEND:20270117T234500.000
+DESCRIPTION:Aufgrund von Instandhaltungsarbeiten an der Infrastruktur/Strecke der Deutschen Bahn (DB InfraGO AG) werden einige Zugverbindungen in den späten Abend- und Nachtstunden am Donnerstag\, 14. Januar\, zwischen Osnabrück Hbf und Bramsche durch einen Ersatzverkehr mit Bussen bedient. Zudem kommt es bei der Zugverbindung am Sonntag\, 17. Januar\, um 21:24 Uhr ab Osnabrück Hbf zu einer geänderten Ankunftszeit in Bremen Hbf. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506318/rb-58-ersatzfahrplan-vom-19-01-bis-23-01-2027.pdf
+CATEGORIES:RB58
+END:VEVENT
+BEGIN:VEVENT
+UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506303/rb-75-ersatzfahrplan-vom-01-01-bis-04-01-2027.pdf
+SUMMARY:RB58 – Baustelle
+DTSTART:20270119T211500.000
+DTEND:20270123T014500.000
+DESCRIPTION:Aufgrund von Instandhaltungsarbeiten an der Infrastruktur/Strecke der Deutschen Bahn (DB InfraGO AG) werden sechs Zugverbindungen in den späten Abend- und Nachtstunden am Dienstag\, 19. Januar und Donnerstag\, 21. Januar\, zwischen Bremen Hbf und Delmenhorst durch einen Ersatzverkehr mit Bussen bedient. Zudem kommt es bei zwei Zugverbindungen zu Fahrtzeitänderungen am Freitag\, 22. Januar und Samstag\, 23. Januar\, in den späten Abend- und Nachtstunden von Delmenhorst in Richtung Lohne (Oldb). Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506303/rb-75-ersatzfahrplan-vom-01-01-bis-04-01-2027.pdf
+CATEGORIES:RB58
+END:VEVENT
 END:VCALENDAR

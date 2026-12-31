@@ -17,4 +17,12 @@ DTEND:20261231T234500.000
 DESCRIPTION:Aufgrund von Straßenbauarbeiten kann die reguläre Ersatzhaltestelle in Brakel\, Bussteig 1\, ab Montag\, 26. Oktober\, bis voraussichtlich Ende Dezember nicht angefahren werden. An der Straße \\"Am Bahndamm\\" wird beidseitig alternativ in Richtung Paderborn Hbf an der Linienbushaltestelle Brakel\, Schulzentrum bzw. in der Gegenrichtung an einer neu eingerichteten Ersatzhaltestelle auf der gegenüberliegenden Straßenseite in Höhe der Hausnummer 34 gehalten. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506310/rs-1-ersatzfahrplan-vom-04-01-bis-08-01-2027.pdf
 CATEGORIES:RB84
 END:VEVENT
+BEGIN:VEVENT
+UID:https://download.transdev.de/transdev/uploads/nwb/schedule/1506319/rb-85-ersatzfahrplan-am-23-01-2027.pdf
+SUMMARY:RB84 – Baustelle
+DTSTART:20270112T211500.000
+DTEND:20270117T000000.000
+DESCRIPTION:Aufgrund von Instandhaltungsarbeiten der Deutschen Bahn (DB InfraGO AG) werden einige Züge der Linie RB 84 von Dienstag\, 12. Januar\, bis Donnerstag\, 14. Januar\, und Samstag\, 16\, Januar\, auf unterschiedlichen Streckenabschnitten zwischen Paderborn Hbf und Kreiensen durch einen Ersatzverkehr mit Bussen bedient. Ersatzfahrplan: https://download.transdev.de/transdev/uploads/nwb/schedule/1506319/rb-85-ersatzfahrplan-am-23-01-2027.pdf
+CATEGORIES:RB84
+END:VEVENT
 END:VCALENDAR
